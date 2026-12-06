@@ -8,3 +8,7 @@ index 975e13a..6988c8d 100644
 -Create release branch with human (master) in boots (boots branch) and hat (hat branch).
 +Create release branch with human (master) in boots (boots branch) and hat (hat branch)
 with nice buttons on his jacket (buttons branch)
+
+
+было сделано 11 коммитов, после коммита этого файла
+станет 12 коммитов
